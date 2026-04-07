@@ -1,0 +1,1 @@
+[<<$spinner>>] Logged In For: [ <<$user.uptime.fmt>> ] // User: [<<$user.username>>] // Expiry: [ in <<$user.time_until.expiry.fmt>>] // Ongoing: [<<$total.ongoing>>//<<$max.slots>>] [<<$spinner>>]

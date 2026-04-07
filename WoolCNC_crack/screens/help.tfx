@@ -1,0 +1,15 @@
+<<$clear>>
+<<$brightYellow>>Available commands:<<$reset>>
+
+<<$cyan>>help<<$reset>>          Show this help screen  
+<<$cyan>>date<<$reset>>          Show the current server time  
+<<$cyan>>echo [text]<<$reset>>   Echo the input text  
+<<$cyan>>whoami<<$reset>>        Show your profile details  
+<<$cyan>>passwd <old> <new><<$reset>>   Change your password  
+<<$cyan>>screen <name><<$reset>>  Render any other .tfx screen  
+<<$cyan>>adduser<<$reset>>       (admin) Create users interactively  
+<<$cyan>>deluser <user><<$reset>> (admin) Delete a user
+<<$cyan>>setlimit <user> <limit><<$reset>> (admin) Set daily attack limit
+<<$cyan>>warning add/delete <user><<$reset>> (admin) Manage warnings
+<<$cyan>>ban add/delete <user><<$reset>>     (admin) Manage bans
+<<$cyan>>exit<<$reset>>          Exit the shell

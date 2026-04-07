@@ -1,0 +1,5 @@
+1. Upload the CNC folder to your server.
+
+2. Run the following command:
+
+cd CNC; chmod 777 *; ./SSN_FULL_SETUP.sh your_license_key_here

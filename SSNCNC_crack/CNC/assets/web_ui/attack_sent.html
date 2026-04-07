@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Error: False</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f6f8;
+            color: #333;
+            margin: 0;
+            padding: 2rem;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .attack-info {
+            background-color: #ffffff;
+            border-radius: 10px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        .attack-info h2 {
+            margin-top: 0;
+            font-size: 1.25rem;
+            color: #555;
+        }
+
+        .attack-info pre {
+            background-color: #f0f2f5;
+            padding: 1rem;
+            border-radius: 8px;
+            overflow-x: auto;
+            white-space: pre-wrap;
+            font-family: monospace;
+        }
+
+        a {
+            color: #0077cc;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        {{ range $attack_sent_page := .attack_sent }}
+        <div class="attack-info">
+            <pre>{
+    "attack_id": {{ $attack_sent_page.Attackid }},
+    "target": "{{ $attack_sent_page.Target }}",
+    "port": {{ $attack_sent_page.Port }},
+    "duration": {{ $attack_sent_page.Duration }},
+    "method": "{{ $attack_sent_page.Method }}",
+    "concurrents_used": {{ $attack_sent_page.Concurrents }},
+    "ongoing": "{{ $attack_sent_page.Running }}",
+    "time_to_send": {{ $attack_sent_page.Tts }},
+    "target_asn": "{{ $attack_sent_page.Asn }}",
+    "target_isp": "{{ $attack_sent_page.Isp }}",
+    "target_org": "{{ $attack_sent_page.Org }}",
+    "target_country": "{{ $attack_sent_page.Country }}",
+    "target_country_code": "{{ $attack_sent_page.Countrycode }}",
+    "target_region": "{{ $attack_sent_page.Region }}",
+    "target_city": "{{ $attack_sent_page.City }}",
+    "target_zip": "{{ $attack_sent_page.Zip }}",
+    "target_time_zone": "{{ $attack_sent_page.Timezone }}",
+    "error": {{ $attack_sent_page.Error }}
+}</pre>
+        </div>
+        {{ end }}
+    </main>
+</body>
+</html>
+
+<!-- If you see this, congrats! Space is the best <3  -->

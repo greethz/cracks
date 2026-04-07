@@ -1,0 +1,14 @@
+<<$clear>>
+<<$brightMagenta>>=== User Statistics ===<<$reset>>
+
+Username:      <<$cyan>><<$user>><<$reset>>
+Admin:         <<$cyan>><<$isAdmin>><<$reset>>
+VIP:           <<$cyan>><<$vip>><<$reset>>
+MaxTime (sec): <<$cyan>><<$maxTime>><<$reset>>
+Concurrents:   <<$cyan>><<$concurrents>><<$reset>>
+Daily Limit:   <<$cyan>><<$dailylimit>><<$reset>>
+Attacks Today: <<$cyan>><<$attackstoday>><<$reset>>
+Days Left:     <<$cyan>><<$daysLeft>><<$reset>>
+Expires On:    <<$cyan>><<$expiration>><<$reset>>
+
+<<$green>>Type <<$brightWhite>>help<<$green>> for help<<$reset>>

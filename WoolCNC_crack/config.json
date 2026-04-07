@@ -1,0 +1,157 @@
+{
+    "cncName": "WoolCNC",
+    "port": 888,
+    "preAuthBanner": "Authorized users only \u2013 Access via SSH!",
+    "shellTitle": "WoolCNC Title <<$currentattacks>>/<<$globalconcurrents>>",
+    "shellTitleTypewrite": false,
+    "globalConcurrents": 10,
+    "forceMFA": false,
+    "discordWebhook": "",
+    "fake_botnet_shelltitle": {
+        "max": 1200,
+        "min": 1000,
+        "prefix": "Bots: ",
+        "enabled": true
+    },
+    "spamProtection": {
+        "enabled": true,
+        "windowMinutes": 30,
+        "maxPerWindow": 5
+    },
+    "tfxCommands": {
+        "help": {
+            "file": "help.tfx",
+            "vipOnly": false,
+            "groups": []
+        },
+        "stats": {
+            "file": "stats.tfx",
+            "vipOnly": false,
+            "groups": []
+        },
+        "methods": {
+            "file": "methods.tfx",
+            "vipOnly": false,
+            "groups": []
+        },
+        "test": {
+            "file": "123.tfx",
+            "vipOnly": false,
+            "groups": []
+        }
+    },
+    "methods": {
+        "ovh": {
+            "urls": [
+                {
+                    "url": "http://domain.tld/attack?target=<<$target>>&port=<<$port>>&duration=<<$duration>>&ttl=<<$ttl>>&size=<<$size>>",
+                    "delay": 0,
+                    "vipOnly": false,
+                    "groups": []
+                },
+                {
+                    "url": "http://domain.tld/attack2?target=<<$target>>&port=<<$port>>&duration=<<$duration>>&ttl=<<$ttl>>&size=<<$size>>",
+                    "delay": 10,
+                    "vipOnly": true,
+                    "groups": []
+                }
+            ],
+            "vipOnly": true,
+            "groups": []
+        },
+        "udp": {
+            "urls": [
+                {
+                    "url": "http://domain.tld/udp?host=<<$target>>&p=<<$port>>&time=<<$duration>>&ttl=<<$ttl>>",
+                    "delay": 0,
+                    "vipOnly": false,
+                    "groups": []
+                }
+            ],
+            "vipOnly": false,
+            "groups": []
+        },
+        "stop": {
+            "urls": [
+                {
+                    "url": "http://domain.tld/stop?id=<<$id>>",
+                    "delay": 0,
+                    "vipOnly": false,
+                    "groups": []
+                }
+            ],
+            "vipOnly": false,
+            "groups": []
+        }
+    },
+    "attackParams": {
+        "ovh": {
+            "ttl": {
+                "dynamic": true,
+                "vipOnly": false,
+                "groups": []
+            },
+            "size": {
+                "dynamic": false,
+                "vipOnly": false,
+                "groups": []
+            }
+        },
+        "udp": {
+            "ttl": {
+                "dynamic": true,
+                "vipOnly": false,
+                "groups": []
+            }
+        },
+        "stop": {
+            "id": {
+                "dynamic": false,
+                "vipOnly": false,
+                "groups": []
+            }
+        }
+    },
+    "plans": {
+        "basic": {
+            "groups": [],
+            "maxTime": 60,
+            "concurrents": 1,
+            "vip": false,
+            "attackLimit": 0,
+            "expirationDays": 30
+        }
+    },
+    "litecoinRPC": {
+        "url": "http://localhost:9332",
+        "username": "user",
+        "password": "pass"
+    },
+    "litecoinForwardAddress": "",
+    "telegram": {
+        "token": "",
+        "plans": {
+            "basic": {
+                "file": "basic.txt",
+                "price": 10,
+                "currency": "USD"
+            }
+        }
+    },
+    "blacklist": {
+        "ips": [
+            "127.0.0.1",
+            "192.168.0.0/24"
+        ],
+        "ports": [
+            22,
+            80
+        ],
+        "domains": [
+            "example.com"
+        ],
+        "tlds": [
+            "gov"
+        ]
+    }
+}

@@ -1,0 +1,16 @@
+[H[2J
+[33m    |\__/,|   (`\    [96mWoolCNC[0m
+[33m  _.|o o  |_   ) )
+[33m -(((---(((--------
+[0m
+
+[92mWelcome, <<$user>>[0m!
+
+VIP:           [35m<<$vip>>[0m
+Days left:     [36m<<$daysLeft>>[0m
+Concurrents:   [36m<<$concurrents>>[0m
+MaxTime (sec): [36m<<$maxTime>>[0m
+Daily Limit:   [36m<<$dailylimit>>[0m
+Used Today:    [36m<<$attackstoday>>[0m
+
+Type [32mhelp[0m to get started.

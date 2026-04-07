@@ -1,0 +1,22 @@
+
+ [97mLink[91m:[97m https://cfx.re/join/<<$cfx.code>>
+ 
+ [97mCfx Code[91m:[97m <<$cfx.code>>
+ 
+ [97mOwner Name[91m:[97m <<$cfx.owner_name>>
+ [97mMap Name[91m:[97m <<$cfx.map_name>>
+ [97mServer Last Seen[91m:[97m <<$cfx.server_last_seen>>
+ 
+ [97mDiscord Link[91m:[97m <<$cfx.server_discord>>
+ [97mServer Store[91m:[97m <<$cfx.server_store>>
+
+ [97mOnline Players[91m:[97m <<$cfx.players.current>>
+ [97mMax Players[91m:[97m <<$cfx.players.max>>
+ 
+ [97mIP[91m:[97m <<$cfx.ip>>
+ [97mPort[91m:[97m <<$cfx.port>>
+
+ [97mCountry[91m:[97m <<$cfx.country>>
+ [97mHosting[91m:[97m <<$cfx.hosting>>
+ [97mOrganization[91m:[97m <<$cfx.org>>
+

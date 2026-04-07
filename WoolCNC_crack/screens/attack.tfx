@@ -1,0 +1,18 @@
+<<$clear>>
+<<$yellow>>    |\__/,|   (`\    <<$brightRed>>ATTACK<<$reset>>
+<<$yellow>>  _.|x x  |_   ) )
+<<$yellow>> -(((---(((--------
+<<$reset>>
+
+<<$brightGreen>>Target      : <<$brightWhite>><<$target>><<$reset>>
+<<$brightGreen>>Port        : <<$brightWhite>><<$port>><<$reset>>
+<<$brightGreen>>Duration    : <<$brightWhite>><<$duration>>s<<$reset>>
+
+<<$cyan>>User        : <<$brightWhite>><<$user>><<$reset>>
+<<$cyan>>VIP         : <<$brightWhite>><<$vip>><<$reset>>
+<<$cyan>>Admin       : <<$brightWhite>><<$isAdmin>><<$reset>>
+<<$cyan>>Days left   : <<$brightWhite>><<$daysLeft>><<$reset>>
+<<$cyan>>Concurrents : <<$brightWhite>><<$concurrents>><<$reset>>
+<<$cyan>>MaxTime (s) : <<$brightWhite>><<$maxTime>><<$reset>>
+
+<<$yellow>>Type <<$brightWhite>>help<<$yellow>> to continue<<$reset>>

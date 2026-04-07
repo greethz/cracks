@@ -1,0 +1,12 @@
+{
+    "settings": {
+        "license_key": "ez cracka t.me/star_redirect",
+        "note": "If you have purchased the DLC from t.me/tcpsyn put your license key above, server IP below, and go to 'assets/dlc/premium.json'",
+        "proxy_ip": "127.0.0.1"
+    },
+    "proxied_host": {
+        "backend_ip": "127.0.0.1",
+        "backend_port": 400,
+        "optional_note": "Free version port is: 10000"
+    }
+}
